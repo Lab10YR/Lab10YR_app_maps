@@ -6,7 +6,7 @@
     <link>https://lab10yr.com</link>
     <description>Data-driven articles on soil science, infrastructure risk, fragile soils, and land intelligence — built on SSURGO national soil data.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:29:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:22:02 GMT</lastBuildDate>
     <atom:link href="https://lab10yr.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://lab10yr.com/landing/png_logo/lab10yr_logo_dark.png</url>
@@ -17,8 +17,15 @@
     <title>The Ground Beneath the Cloud</title>
     <link>https://lab10yr.com/articles/the-ground-beneath-the-cloud</link>
     <guid isPermaLink="true">https://lab10yr.com/articles/the-ground-beneath-the-cloud</guid>
-    <pubDate>Tue, 01 Dec 2026 03:29:27 GMT</pubDate>
+    <pubDate>Wed, 02 Dec 2026 12:22:02 GMT</pubDate>
     <description>A soil map the country has had for decades quietly decides where the AI build-out can actually happen. GroundScore reads it.</description>
+  </item>
+  <item>
+    <title>Soil Salinity Mapping From Satellite: The Invisible Threat to Western Irrigated Agriculture</title>
+    <link>https://lab10yr.com/articles/soil-salinity-mapping-from-satellite-the-invisible-threat-to-1796214119464</link>
+    <guid isPermaLink="true">https://lab10yr.com/articles/soil-salinity-mapping-from-satellite-the-invisible-threat-to-1796214119464</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Satellite remote sensing bridges the gap between static SSURGO surveys and dynamic salt accumulation in western irrigated lands.</description>
   </item>
   <item>
     <title>Soil Salinity Mapping From Satellite: The Invisible Threat to Western Irrigated Agriculture</title>
