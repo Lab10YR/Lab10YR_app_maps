@@ -1,7 +1,16 @@
 {
-  "totalArticles": 139,
-  "lastUpdated": "2026-12-02T12:22:02.221Z",
+  "totalArticles": 140,
+  "lastUpdated": "2026-12-04T21:18:54.401Z",
   "articles": [
+    {
+      "title": "What Pipeline Operators Don't Know About Soil Corrosivity",
+      "angle": "infrastructure",
+      "format": "short",
+      "wordCount": 849,
+      "generatedAt": "2026-12-04T21:18:51.486Z",
+      "topicIndex": 0,
+      "url": "https://lab10yr.com/articles/what-pipeline-operators-don-t-know-about-soil-corrosivity-1796419131486"
+    },
     {
       "title": "Soil Salinity Mapping From Satellite: The Invisible Threat to Western Irrigated Agriculture",
       "angle": "remote sensing",

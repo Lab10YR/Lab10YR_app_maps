@@ -6,7 +6,7 @@
     <link>https://lab10yr.com</link>
     <description>Data-driven articles on soil science, infrastructure risk, fragile soils, and land intelligence — built on SSURGO national soil data.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:22:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:18:54 GMT</lastBuildDate>
     <atom:link href="https://lab10yr.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://lab10yr.com/landing/png_logo/lab10yr_logo_dark.png</url>
@@ -17,8 +17,15 @@
     <title>The Ground Beneath the Cloud</title>
     <link>https://lab10yr.com/articles/the-ground-beneath-the-cloud</link>
     <guid isPermaLink="true">https://lab10yr.com/articles/the-ground-beneath-the-cloud</guid>
-    <pubDate>Wed, 02 Dec 2026 12:22:02 GMT</pubDate>
+    <pubDate>Fri, 04 Dec 2026 21:18:54 GMT</pubDate>
     <description>A soil map the country has had for decades quietly decides where the AI build-out can actually happen. GroundScore reads it.</description>
+  </item>
+  <item>
+    <title>What Pipeline Operators Don&apos;t Know About Soil Corrosivity</title>
+    <link>https://lab10yr.com/articles/what-pipeline-operators-don-t-know-about-soil-corrosivity-1796419131486</link>
+    <guid isPermaLink="true">https://lab10yr.com/articles/what-pipeline-operators-don-t-know-about-soil-corrosivity-1796419131486</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Public soil surveys hold the key to pipeline integrity, yet twenty-two percent of U.S. map units rated High corrosivity for steel are routinely ignored during routing.</description>
   </item>
   <item>
     <title>Soil Salinity Mapping From Satellite: The Invisible Threat to Western Irrigated Agriculture</title>
