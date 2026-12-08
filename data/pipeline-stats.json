@@ -1,7 +1,16 @@
 {
-  "totalArticles": 140,
-  "lastUpdated": "2026-12-04T21:18:54.401Z",
+  "totalArticles": 141,
+  "lastUpdated": "2026-12-08T02:44:49.947Z",
   "articles": [
+    {
+      "title": "What Pipeline Operators Don't Know About Soil Corrosivity",
+      "angle": "infrastructure",
+      "format": "short",
+      "wordCount": 996,
+      "generatedAt": "2026-12-08T02:44:46.517Z",
+      "topicIndex": 0,
+      "url": "https://lab10yr.com/articles/what-pipeline-operators-don-t-know-about-soil-corrosivity-1796697886517"
+    },
     {
       "title": "What Pipeline Operators Don't Know About Soil Corrosivity",
       "angle": "infrastructure",
