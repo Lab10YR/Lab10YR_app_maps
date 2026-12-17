@@ -6,7 +6,7 @@
     <link>https://lab10yr.com</link>
     <description>Data-driven articles on soil science, infrastructure risk, fragile soils, and land intelligence — built on SSURGO national soil data.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:29:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:10:56 GMT</lastBuildDate>
     <atom:link href="https://lab10yr.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://lab10yr.com/landing/png_logo/lab10yr_logo_dark.png</url>
@@ -17,8 +17,15 @@
     <title>The Ground Beneath the Cloud</title>
     <link>https://lab10yr.com/articles/the-ground-beneath-the-cloud</link>
     <guid isPermaLink="true">https://lab10yr.com/articles/the-ground-beneath-the-cloud</guid>
-    <pubDate>Wed, 16 Dec 2026 21:29:27 GMT</pubDate>
+    <pubDate>Thu, 17 Dec 2026 18:10:56 GMT</pubDate>
     <description>A soil map the country has had for decades quietly decides where the AI build-out can actually happen. GroundScore reads it.</description>
+  </item>
+  <item>
+    <title>The Hidden Soil Risk in Your Insurance Portfolio</title>
+    <link>https://lab10yr.com/articles/the-hidden-soil-risk-in-your-insurance-portfolio-1797531051406</link>
+    <guid isPermaLink="true">https://lab10yr.com/articles/the-hidden-soil-risk-in-your-insurance-portfolio-1797531051406</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Catastrophe models frequently miss the single most destructive ground movement hazard in the United States, leaving billions in structural liabilities exposed to unmapped shrink-swell soils.</description>
   </item>
   <item>
     <title>Renewable Energy Siting Is a Soil Problem First</title>
