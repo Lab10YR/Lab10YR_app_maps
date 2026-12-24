@@ -6,7 +6,7 @@
     <link>https://lab10yr.com</link>
     <description>Data-driven articles on soil science, infrastructure risk, fragile soils, and land intelligence — built on SSURGO national soil data.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:18:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:21:16 GMT</lastBuildDate>
     <atom:link href="https://lab10yr.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://lab10yr.com/landing/png_logo/lab10yr_logo_dark.png</url>
@@ -17,8 +17,15 @@
     <title>The Ground Beneath the Cloud</title>
     <link>https://lab10yr.com/articles/the-ground-beneath-the-cloud</link>
     <guid isPermaLink="true">https://lab10yr.com/articles/the-ground-beneath-the-cloud</guid>
-    <pubDate>Tue, 22 Dec 2026 20:18:58 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 19:21:16 GMT</pubDate>
     <description>A soil map the country has had for decades quietly decides where the AI build-out can actually happen. GroundScore reads it.</description>
+  </item>
+  <item>
+    <title>How to Query 967,000 Soil Records in 30 Seconds</title>
+    <link>https://lab10yr.com/articles/how-to-query-967-000-soil-records-in-30-seconds-1798140072986</link>
+    <guid isPermaLink="true">https://lab10yr.com/articles/how-to-query-967-000-soil-records-in-30-seconds-1798140072986</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <description>How to query nearly one million soil components and millions of horizon records in seconds using the free Soil Data Access API.</description>
   </item>
   <item>
     <title>The Hidden Soil Risk in Your Insurance Portfolio</title>

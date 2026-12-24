@@ -1,7 +1,16 @@
 {
-  "totalArticles": 148,
-  "lastUpdated": "2026-12-22T20:18:58.474Z",
+  "totalArticles": 149,
+  "lastUpdated": "2026-12-24T19:21:16.611Z",
   "articles": [
+    {
+      "title": "How to Query 967,000 Soil Records in 30 Seconds",
+      "angle": "technical",
+      "format": "short",
+      "wordCount": 649,
+      "generatedAt": "2026-12-24T19:21:12.986Z",
+      "topicIndex": 3,
+      "url": "https://lab10yr.com/articles/how-to-query-967-000-soil-records-in-30-seconds-1798140072986"
+    },
     {
       "title": "The Hidden Soil Risk in Your Insurance Portfolio",
       "angle": "insurance",
